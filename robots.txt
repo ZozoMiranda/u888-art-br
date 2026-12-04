@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://u888.art.br/sitemap.xml
+Sitemap: https://mundou888.com/sitemap.xml
